@@ -7,24 +7,24 @@
     5. Cambio de pin.
 # Funcionalidades y guía de uso:
 Durante el programa, el usuario deberá ir seleccionando la opción que desee realizar. Para ello solo tiene que marcar el número que precede tiene cada opción.
-- Nuestro banco pide al usuario que inicie sesión en una cuenta existente o se registre y cree una nueva cuenta.
+- Nuestro banco pide al usuario que **inicie sesión** en una cuenta existente o se **registre** y cree una nueva cuenta.
 
 ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki1.png)
 
-- Para iniciar sesión al usuario se le solicitará el nombre de la cuenta y su clave personal.
+- Para **iniciar sesión** al usuario se le solicitará el nombre de la cuenta y su clave personal.
 
 ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki3.png) ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki4.png)
 
-- Para registrarse y crear una cuenta al usuario se le solicitará también el nombre de la cuenta y la clave personal que quiera usar, una vez realizado este proceso se debe reiniciar el programa para que la cuenta se genere correctamente.
+- Para **registrarse y crear una cuenta** al usuario se le solicitará también el nombre de la cuenta y la clave personal que quiera usar, una vez realizado este proceso se debe reiniciar el programa para que la cuenta se genere correctamente.
 
 ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki5.png)
 
 - Una vez iniciada la sesión o creada la nueva cuenta, introduciendo el nombre y a clave de la cuenta, al usuario le 
-aparecerá un menú con las diferentes operaciones bancarias que puede realizar, tras cada operación el usuario volverá a este menú.
+aparecerá un **menú** con las diferentes operaciones bancarias que puede realizar, tras cada operación el usuario volverá a este menú.
 
 ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki2.png)
 
-- Para retirar efectivo el programa le solicitara la cantidad que desea retirar y si esta es valida le mostrara el saldo restante en pantalla.
+- Para **retirar efectivo** el programa le solicitara la cantidad que desea retirar y si esta es valida le mostrara el saldo restante en pantalla.
 ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki6.png)
 ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki7.png) 
 
@@ -32,20 +32,20 @@ aparecerá un menú con las diferentes operaciones bancarias que puede realizar,
 
 ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki8.png)
 
-- Para ingresar dinero en la cuenta el procedimiento es el mismo que para retirarlo, el programa solicita una cantidad al usuario, la suma al saldo anterior y muestra en pantalla el nuevo saldo disponible.
+- Para **ingresar dinero** en la cuenta el procedimiento es el mismo que para retirarlo, el programa solicita una cantidad al usuario, la suma al saldo anterior y muestra en pantalla el nuevo saldo disponible.
 - Si selecciona la opción de consultar el saldo el programa muestra en pantalla el saldo disponible del usuario.
  
 ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki9.png)
 
-- Si se selecciona la opción de consulta de movimientos se muestran en pantalla los movimientos realizados en su cuenta junto al saldo restante y la fecha y hora a la que fueron realizados.
+- Si se selecciona la opción de **consulta de movimientos** se muestran en pantalla los movimientos realizados en su cuenta junto al saldo restante y la fecha y hora a la que fueron realizados.
 
 ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki10.png)
 
-- Para cambiar la clave personal el programa solicita al usuario la clave actual y una vez introducida correctamente solicita la nueva clave que quiere utilizar.
+- Para **cambiar la clave** personal el programa solicita al usuario la clave actual y una vez introducida correctamente solicita la nueva clave que quiere utilizar.
 
 ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki11.png)
 ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki12.png)
 
-- Una vez realizadas las operaciones bancarias y el usuario cerrar sesión. El programa vuelve a solicitar al siguiente usuario que inicie sesión con su cuenta o que se registre.
+- Una vez realizadas las operaciones bancarias y el usuario **cerrar sesión**. El programa vuelve a solicitar al siguiente usuario que inicie sesión con su cuenta o que se registre.
 
 
