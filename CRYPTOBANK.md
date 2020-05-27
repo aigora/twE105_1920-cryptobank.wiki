@@ -33,7 +33,8 @@ aparecerá un **menú** con las diferentes operaciones bancarias que puede reali
 ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki8.png)
 
 - Para **ingresar dinero** en la cuenta el procedimiento es el mismo que para retirarlo, el programa solicita una cantidad al usuario, la suma al saldo anterior y muestra en pantalla el nuevo saldo disponible.
-- Si selecciona la opción de consultar el saldo el programa muestra en pantalla el saldo disponible del usuario.
+
+- Si selecciona la opción de **consultar el saldo** el programa muestra en pantalla el saldo disponible del usuario.
  
 ![](https://github.com/aigora/twE105_1920-cryptobank/blob/master/images/wiki9.png)
 
@@ -48,4 +49,17 @@ aparecerá un **menú** con las diferentes operaciones bancarias que puede reali
 
 - Una vez realizadas las operaciones bancarias y el usuario **cerrar sesión**. El programa vuelve a solicitar al siguiente usuario que inicie sesión con su cuenta o que se registre.
 
-
+#Código y uso de funciones y estructuras
+Para que la lectura del programa sea mas sencilla hemos dividido el condigo en dos partes. La primera de ellas, 'codigo.c', almacena la estructura principal del programa donde usaremos ficheros donde se encuentran guardados los datos de los usuarios, y a través de varios switch-case anidados podemos movernos por los distintos menús del programa, mencionados anteriormente. Debido a que casi todas opciones del menú están formadas por funciones que poseen punteros y estructuras, y para que resultara mas legible la lectura del programa hemos realizado una librería donde desarrollaremos todas estas funciones:
+```
+int comprobarUsuario (datosCliente *cliente, datosUsuario *usuario); 
+int comprobarClave (datosCliente *cliente, datosUsuario *usuario);
+void crearUsuario (datosCliente *cliente, datosUsuario *usuario, FILE *pf);
+int actualizarFile1 (datosUsuario *usuario, FILE *pf); // SOBRESCRIBE EL FILE ANTERIOR
+int actualizarFile2 (datosUsuario *usuario, FILE *pf); // AÑADE INFORMACION AL FILE DESPUES DE SER CREADO
+int retirarEfectivo (datosCliente *cliente, datosUsuario *usuario);
+int imprimeMovimientos (datosUsuario *usuario);
+int ingresarEfectivo (datosCliente *cliente, datosUsuario *usuario);
+void cambiarClave (datosUsuario *usuario);
+void fechayhora(datosMovimientos *movimientos);
+``` 
