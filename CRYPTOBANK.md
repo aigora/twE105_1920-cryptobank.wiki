@@ -51,8 +51,8 @@ aparecerá un **menú** con las diferentes operaciones bancarias que puede reali
 
 # Código y uso de funciones y estructuras:
 Para que la lectura del programa sea mas sencilla hemos dividido el condigo en dos partes. 
-La primera de ellas, _codigo.c_, almacena la estructura principal del programa donde usaremos ficheros donde se encuentran guardados los datos de los usuarios, y a través de varios switch-case anidados podemos movernos por los distintos menús del programa, mencionados anteriormente. 
-Debido a que casi todas opciones del menú están formadas por funciones que poseen punteros y estructuras, y para que resultara mas legible la lectura del programa hemos realizado una librería donde desarrollaremos todas estas funciones.
+- La primera de ellas, _codigo.c_, almacena la estructura principal del programa donde usaremos ficheros donde se encuentran guardados los datos de los usuarios, y a través de varios switch-case anidados podemos movernos por los distintos menús del programa, mencionados anteriormente. 
+- Debido a que casi todas opciones del menú están formadas por funciones que poseen punteros y estructuras, y para que resultara mas legible la lectura del programa hemos realizado una librería donde desarrollaremos todas estas funciones:
 ```
 int comprobarUsuario (datosCliente *cliente, datosUsuario *usuario); 
 int comprobarClave (datosCliente *cliente, datosUsuario *usuario);
