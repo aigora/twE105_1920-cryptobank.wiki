@@ -93,3 +93,6 @@ typedef struct{ // DATOS DE CLIENTES NUEVOS
 	float cantidad;
 }datosCliente;
 ```
+# Ficheros:
+- Para la realización de este programa hemos usado un fichero de tipo .txt llamado _usuarios_ en el cual se almacenaban los datos mas generales de cada usuario, es decir, el nombre de la cuenta, la clave personal y el saldo, separados por punto y coma cada uno de estos datos.
+- Mientras que para almacenar los movimientos, cada usuario tenia un fichero de tipo .txt independiente, llamado con el nombre de la cuenta a la que pertenece. Estos ficheros contienen la fecha, hora, cantidad, y saldo restante, separados también por punto y coma, correspondiente a cada movimiento realizado en la cuenta.
